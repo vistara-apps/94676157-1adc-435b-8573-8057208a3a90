@@ -1,0 +1,14 @@
+{
+  "name": "Agentic DeFi Arena",
+  "description": "Agentic DeFi Arena is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Agentic DeFi Arena",
+      "description": "Agentic DeFi Arena is a Base Mini App built with Zara.",
+      "url": "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

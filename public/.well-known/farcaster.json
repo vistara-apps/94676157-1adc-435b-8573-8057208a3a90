@@ -1,0 +1,36 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Agentic DeFi Arena",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app",
+    "imageUrl": "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app/image.png",
+    "splashImageUrl": "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "webhookUrl": "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app/api/webhook",
+    "subtitle": "Built with Zara",
+    "description": "Agentic DeFi Arena is a Base Mini App built with Zara.",
+    "screenshotUrls": [
+      "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app/screenshot1.png",
+      "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app/screenshot2.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "heroImageUrl": "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app/hero.png",
+    "tagline": "Agentic DeFi Arena",
+    "buttonTitle": "Open mini app",
+    "ogTitle": "Agentic DeFi Arena",
+    "ogDescription": "Agentic DeFi Arena is a Base Mini App built with Zara.",
+    "ogImageUrl": "https://94676157-1adc-435b-8573-8057208a3a90.vercel.app/og-image.png",
+    "castShareUrl": "https://warpcast.com/~/compose?text=Check+out+Agentic%20DeFi%20Arena+at+https%3A%2F%2F94676157-1adc-435b-8573-8057208a3a90.vercel.app"
+  }
+}
